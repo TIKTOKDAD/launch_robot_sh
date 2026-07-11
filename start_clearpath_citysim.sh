@@ -19,8 +19,8 @@ else
     source install/setup.bash
 fi
 
-echo "========== 启动 Clearpath Gazebo citysim =========="  y= -90 具有挑战  -43 可以完整的实现路径 
-ros2 launch clearpath_gz simulation.launch.py setup_path:=$HOME/clearpath world:=citysim x:=-15 y:=-90 z:=5.23 yaw:=1.57 rviz:=false
+echo "========== 启动 Clearpath Gazebo citysim =========="
+ros2 launch clearpath_gz simulation.launch.py setup_path:=$HOME/clearpath world:=citysim x:=-15 y:=-57 z:=5.23 yaw:=1.57 rviz:=false
 '
 
 # 右屏：等待 Gazebo 稳定后启动 RViz  
@@ -51,7 +51,7 @@ echo "========== 启动 Clearpath RViz =========="
 ros2 launch clearpath_viz view_robot.launch.py  use_sim_time:=true
 '
 
-# 设置左右布局  ros2 launch clearpath_viz view_robot.launch.py namespace:=a300_0000 use_sim_time:=true
+# 设置左右布局
 tmux select-layout -t "$SESSION" even-horizontal
 
 # 进入 tmux 界面
